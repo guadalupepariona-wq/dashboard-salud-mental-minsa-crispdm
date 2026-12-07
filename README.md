@@ -20,4 +20,5 @@ dashboard-salud-mental-minsa-crispdm/
 ├── 01_data/                  # Dataset limpio y validado (2023–2025) listo para Power BI
 ├── 02_notebooks_etl/         # Notebook de Google Colab con limpieza, auditoría y validación ETL
 ├── 03_powerbi_dashboard/     # Archivo fuente (.pbix) y enlace de despliegue en Power BI Service
+Disponible para descarga directa en la carpeta 03_powerbi_dashboard (SALUD MENTAL_PBcon movil.pbix).
 └── 04_documentacion/         # Informe técnico final (Word/PDF), diccionario de datos y costos
